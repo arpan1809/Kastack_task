@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Message Intelligence Pipeline</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --border: #2d3a4f;
+      --text: #e7ecf3;
+      --muted: #8b9cb3;
+      --accent: #4f8cff;
+      --green: #3ecf8e;
+      --amber: #f5a623;
+      --red: #ff6b6b;
+      --purple: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      padding: 1.5rem 2rem;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(135deg, #152238, #0f1419);
+    }
+    header h1 { margin: 0 0 0.25rem; font-size: 1.6rem; }
+    header p { margin: 0; color: var(--muted); }
+    main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+    }
+    .card h3 { margin: 0 0 0.5rem; font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .card .value { font-size: 1.8rem; font-weight: 700; }
+    section { margin-bottom: 2rem; }
+    section h2 { font-size: 1.2rem; margin-bottom: 0.75rem; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    .tab, button {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem 0.9rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .tab.active, button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .badge.action_required { background: #1e3a5f; color: #7ec8ff; }
+    .badge.meeting_or_event { background: #2d2250; color: var(--purple); }
+    .badge.personal_information { background: #2a3544; color: #94a3b8; }
+    .badge.general_information { background: #1f2937; color: #cbd5e1; }
+    .badge.promotional { background: #3d2a10; color: var(--amber); }
+    .badge.sensitive_information { background: #4a1c1c; color: var(--red); }
+    .risk-high { color: var(--red); font-weight: 700; }
+    .risk-medium { color: var(--amber); font-weight: 700; }
+    .analyzer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 800px) { .analyzer { grid-template-columns: 1fr; } }
+    textarea, input, select {
+      width: 100%;
+      background: #0b1017;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 0.75rem;
+      font: inherit;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    label { display: block; margin-bottom: 0.35rem; color: var(--muted); font-size: 0.85rem; }
+    .field { margin-bottom: 0.75rem; }
+    pre {
+      background: #0b1017;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem;
+      overflow: auto;
+      font-size: 0.82rem;
+      white-space: pre-wrap;
+    }
+    .loading { color: var(--muted); font-style: italic; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Message Intelligence Pipeline</h1>
+    <p>Local rule-based classification, task/event extraction, and sensitive-data detection</p>
+  </header>
+  <main>
+    <div class="grid" id="stats"></div>
+
+    <section>
+      <h2>Live Analyzer</h2>
+      <div class="analyzer">
+        <div class="card">
+          <div class="field"><label for="sender">Sender</label><input id="sender" value="Demo User" /></div>
+          <div class="field"><label for="message">Message (sensitive values will be masked in output)</label><textarea id="message" placeholder="Type a message to classify..."></textarea></div>
+          <button class="primary" id="analyzeBtn">Analyze Message</button>
+        </div>
+        <div class="card">
+          <h3>Result</h3>
+          <pre id="analyzeResult" class="loading">Run analysis to see classification, extraction, and masking.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mandatory Demo Messages (15 IDs)</h2>
+      <div id="mandatoryTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>Browse Results</h2>
+      <div class="tabs" id="categoryTabs"></div>
+      <div id="resultsTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>Extracted Tasks &amp; Events</h2>
+      <div class="tabs">
+        <button class="tab active" data-type="">All</button>
+        <button class="tab" data-type="task">Tasks</button>
+        <button class="tab" data-type="event">Events</button>
+      </div>
+      <div id="tasksTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>Sensitive Information Detections</h2>
+      <div id="sensitiveTable" class="loading">Loading...</div>
+    </section>
+  </main>
+
+  <script>
+    const CATEGORIES = [
+      "action_required", "meeting_or_event", "personal_information",
+      "general_information", "promotional", "sensitive_information"
+    ];
+
+    function badge(category) {
+      const label = category.replace(/_/g, " ");
+      return `<span class="badge ${category}">${label}</span>`;
+    }
+
+    async function fetchJson(url) {
+      const res = await fetch(url);
+      return res.json();
+    }
+
+    function renderStats(summary) {
+      const counts = summary.classification_counts || {};
+      document.getElementById("stats").innerHTML = `
+        <div class="card"><h3>Messages</h3><div class="value">${summary.total_messages || 0}</div></div>
+        <div class="card"><h3>Tasks</h3><div class="value">${summary.tasks_extracted || 0}</div></div>
+        <div class="card"><h3>Events</h3><div class="value">${summary.events_extracted || 0}</div></div>
+        <div class="card"><h3>Sensitive</h3><div class="value">${summary.sensitive_detected || 0}</div></div>
+        ${CATEGORIES.map(c => `<div class="card"><h3>${c.replace(/_/g, " ")}</h3><div class="value">${counts[c] || 0}</div></div>`).join("")}
+      `;
+    }
+
+    function renderMandatory(rows) {
+      if (!rows.length) {
+        document.getElementById("mandatoryTable").innerHTML = "<p>No mandatory demo data. Run pipeline locally first.</p>";
+        return;
+      }
+      document.getElementById("mandatoryTable").innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>Sender</th><th>Masked Message</th><th>Category</th><th>Confidence</th><th>Reason</th></tr></thead>
+          <tbody>
+            ${rows.map(r => `
+              <tr>
+                <td>${r.message_id}</td>
+                <td>${r.sender}</td>
+                <td>${r.masked_message}</td>
+                <td>${badge(r.classification.category)}</td>
+                <td>${r.classification.confidence}</td>
+                <td>${r.classification.reason}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>`;
+    }
+
+    function renderClassifications(rows) {
+      document.getElementById("resultsTable").innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>Category</th><th>Confidence</th><th>Reason</th></tr></thead>
+          <tbody>
+            ${rows.slice(0, 50).map(r => `
+              <tr>
+                <td>${r.message_id}</td>
+                <td>${badge(r.category)}</td>
+                <td>${r.confidence}</td>
+                <td>${r.reason}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>
+        <p style="color:#8b9cb3">Showing first 50 of ${rows.length} results.</p>`;
+    }
+
+    function renderTasks(rows) {
+      document.getElementById("tasksTable").innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>Type</th><th>Title</th><th>Deadline</th><th>Time</th><th>Priority</th><th>Source</th></tr></thead>
+          <tbody>
+            ${rows.slice(0, 40).map(r => `
+              <tr>
+                <td>${r.item_id}</td>
+                <td>${r.type}</td>
+                <td>${r.title}</td>
+                <td>${r.deadline || "—"}</td>
+                <td>${r.time || "—"}</td>
+                <td>${r.priority}</td>
+                <td>${r.source_message_id}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>`;
+    }
+
+    function renderSensitive(rows) {
+      document.getElementById("sensitiveTable").innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>Type</th><th>Risk</th><th>Masked Text</th><th>Action</th></tr></thead>
+          <tbody>
+            ${rows.slice(0, 30).map(r => `
+              <tr>
+                <td>${r.message_id}</td>
+                <td>${r.sensitivity_type}</td>
+                <td class="risk-${r.risk}">${r.risk}</td>
+                <td>${r.masked_text}</td>
+                <td>${r.recommended_action}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>`;
+    }
+
+    async function init() {
+      const summary = await fetchJson("/api/summary");
+      renderStats(summary);
+
+      const mandatory = await fetchJson("/api/mandatory");
+      renderMandatory(mandatory);
+
+      const tabs = document.getElementById("categoryTabs");
+      let activeCategory = "";
+      CATEGORIES.forEach((cat, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "tab" + (idx === 0 ? " active" : "");
+        btn.textContent = cat.replace(/_/g, " ");
+        btn.dataset.category = cat;
+        btn.onclick = async () => {
+          document.querySelectorAll("#categoryTabs .tab").forEach(t => t.classList.remove("active"));
+          btn.classList.add("active");
+          activeCategory = cat;
+          const data = await fetchJson(`/api/classifications?category=${cat}&limit=50`);
+          renderClassifications(data);
+        };
+        tabs.appendChild(btn);
+      });
+
+      const allClassifications = await fetchJson("/api/classifications?limit=50");
+      renderClassifications(allClassifications);
+
+      document.querySelectorAll("[data-type]").forEach(btn => {
+        btn.onclick = async () => {
+          document.querySelectorAll("[data-type]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const type = btn.dataset.type;
+          const url = type ? `/api/tasks-events?type=${type}` : "/api/tasks-events";
+          renderTasks(await fetchJson(url));
+        };
+      });
+      renderTasks(await fetchJson("/api/tasks-events"));
+
+      renderSensitive(await fetchJson("/api/sensitive"));
+    }
+
+    document.getElementById("analyzeBtn").onclick = async () => {
+      const payload = {
+        sender: document.getElementById("sender").value,
+        message: document.getElementById("message").value
+      };
+      const result = await fetch("/api/analyze", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      }).then(r => r.json());
+      document.getElementById("analyzeResult").textContent = JSON.stringify(result, null, 2);
+    };
+
+    init();
+  </script>
+</body>
+</html>

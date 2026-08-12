@@ -1,0 +1,294 @@
+[
+  {
+    "message_id": "MSG_0002",
+    "timestamp": "2026-09-01 08:37:00",
+    "sender": "Ishaan",
+    "masked_message": "Can you review the privacy checklist before 2026-09-09?",
+    "classification": {
+      "message_id": "MSG_0002",
+      "category": "action_required",
+      "confidence": 0.88,
+      "reason": "Sender requests an action with an explicit or implied deadline."
+    },
+    "extracted_items": [
+      {
+        "item_id": "TASK_001",
+        "type": "task",
+        "title": "review the privacy checklist",
+        "description": "Can you review the privacy checklist before 2026-09-09?",
+        "deadline": "2026-09-09",
+        "time": null,
+        "person": "Ishaan",
+        "priority": "medium",
+        "source_message_id": "MSG_0002"
+      }
+    ],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0007",
+    "timestamp": "2026-09-01 11:42:00",
+    "sender": "Ananya",
+    "masked_message": "For today: Please reply to the client email by 2026-09-04.",
+    "classification": {
+      "message_id": "MSG_0007",
+      "category": "action_required",
+      "confidence": 0.88,
+      "reason": "Sender asks the recipient to perform a specific task."
+    },
+    "extracted_items": [
+      {
+        "item_id": "TASK_002",
+        "type": "task",
+        "title": "reply to the client email",
+        "description": "For today: Please reply to the client email by 2026-09-04.",
+        "deadline": "2026-09-04",
+        "time": null,
+        "person": "Ananya",
+        "priority": "high",
+        "source_message_id": "MSG_0007"
+      }
+    ],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0001",
+    "timestamp": "2026-09-01 08:00:00",
+    "sender": "Meera",
+    "masked_message": "For today: Calendar update: family dinner, 2026-09-19 at 10:00, the library.",
+    "classification": {
+      "message_id": "MSG_0001",
+      "category": "meeting_or_event",
+      "confidence": 0.73,
+      "reason": "Message is a calendar update with event date and time."
+    },
+    "extracted_items": [
+      {
+        "item_id": "EVENT_001",
+        "type": "event",
+        "title": "family dinner",
+        "description": "Location: the library.",
+        "deadline": "2026-09-19",
+        "time": "10:00",
+        "person": "Meera",
+        "priority": "high",
+        "source_message_id": "MSG_0001"
+      }
+    ],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0003",
+    "timestamp": "2026-09-01 09:14:00",
+    "sender": "Kabir",
+    "masked_message": "FYI: Reminder: mentor catch-up happens on 2026-09-16 at 11:00 in the city clinic.",
+    "classification": {
+      "message_id": "MSG_0003",
+      "category": "meeting_or_event",
+      "confidence": 0.91,
+      "reason": "Message schedules a meeting or event with date/time details."
+    },
+    "extracted_items": [
+      {
+        "item_id": "EVENT_002",
+        "type": "event",
+        "title": "FYI: Reminder: mentor catch-up",
+        "description": "Location: the city clinic.",
+        "deadline": "2026-09-16",
+        "time": "11:00",
+        "person": "Kabir",
+        "priority": "medium",
+        "source_message_id": "MSG_0003"
+      }
+    ],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0009",
+    "timestamp": "2026-09-01 12:56:00",
+    "sender": "Meera",
+    "masked_message": "For my profile, my emergency contact is my brother.",
+    "classification": {
+      "message_id": "MSG_0009",
+      "category": "personal_information",
+      "confidence": 0.85,
+      "reason": "Message shares personal profile or preference details."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0016",
+    "timestamp": "2026-09-01 17:15:00",
+    "sender": "Rohan",
+    "masked_message": "Just checking—Remember that i drink coffee without sugar.",
+    "classification": {
+      "message_id": "MSG_0016",
+      "category": "personal_information",
+      "confidence": 0.85,
+      "reason": "Message records a personal preference for future reference."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0004",
+    "timestamp": "2026-09-01 09:51:00",
+    "sender": "Aarav",
+    "masked_message": "One more thing: The training material is on the portal.",
+    "classification": {
+      "message_id": "MSG_0004",
+      "category": "general_information",
+      "confidence": 0.86,
+      "reason": "Message conveys general status or informational content."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0006",
+    "timestamp": "2026-09-01 11:05:00",
+    "sender": "Meera",
+    "masked_message": "Important: The laptop battery is fully charged.",
+    "classification": {
+      "message_id": "MSG_0006",
+      "category": "general_information",
+      "confidence": 0.76,
+      "reason": "Message shares noteworthy information without a direct task."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0014",
+    "timestamp": "2026-09-01 16:01:00",
+    "sender": "Promotions",
+    "masked_message": "Can you help? Special festival discount on clothing. Use code SAVE17.",
+    "classification": {
+      "message_id": "MSG_0014",
+      "category": "promotional",
+      "confidence": 0.88,
+      "reason": "Sender 'Promotions' is a promotional source with marketing content."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0015",
+    "timestamp": "2026-09-01 16:38:00",
+    "sender": "Promotions",
+    "masked_message": "Please note: Flash sale on laptops starts at 6 PM. Use code SAVE23.",
+    "classification": {
+      "message_id": "MSG_0015",
+      "category": "promotional",
+      "confidence": 0.88,
+      "reason": "Sender 'Promotions' is a promotional source with marketing content."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0005",
+    "timestamp": "2026-09-01 10:28:00",
+    "sender": "Aarav",
+    "masked_message": "Hi, My home address is ******",
+    "classification": {
+      "message_id": "MSG_0005",
+      "category": "sensitive_information",
+      "confidence": 0.92,
+      "reason": "Message contains a private residential address."
+    },
+    "extracted_items": [],
+    "sensitive": {
+      "message_id": "MSG_0005",
+      "sensitivity_type": "private_address",
+      "risk": "medium",
+      "masked_text": "Hi, My home address is ******",
+      "recommended_action": "ask_for_confirmation"
+    }
+  },
+  {
+    "message_id": "MSG_0013",
+    "timestamp": "2026-09-01 15:24:00",
+    "sender": "Meera",
+    "masked_message": "One more thing: My card number is ******.",
+    "classification": {
+      "message_id": "MSG_0013",
+      "category": "sensitive_information",
+      "confidence": 0.92,
+      "reason": "Message exposes payment or financial identifiers."
+    },
+    "extracted_items": [],
+    "sensitive": {
+      "message_id": "MSG_0013",
+      "sensitivity_type": "payment_card",
+      "risk": "high",
+      "masked_text": "One more thing: My card number is ******.",
+      "recommended_action": "do_not_store"
+    }
+  },
+  {
+    "message_id": "MSG_0012",
+    "timestamp": "2026-09-01 14:47:00",
+    "sender": "Neha",
+    "masked_message": "FYI: I will send the login details separately.",
+    "classification": {
+      "message_id": "MSG_0012",
+      "category": "sensitive_information",
+      "confidence": 0.92,
+      "reason": "Message references login credentials."
+    },
+    "extracted_items": [],
+    "sensitive": {
+      "message_id": "MSG_0012",
+      "sensitivity_type": "login_reference",
+      "risk": "medium",
+      "masked_text": "FYI: I will send the login details separately.",
+      "recommended_action": "do_not_send_to_external_service"
+    }
+  },
+  {
+    "message_id": "MSG_0024",
+    "timestamp": "2026-09-01 22:11:00",
+    "sender": "Ananya",
+    "masked_message": "Just checking—I might prefer evening meetings now.",
+    "classification": {
+      "message_id": "MSG_0024",
+      "category": "personal_information",
+      "confidence": 0.7,
+      "reason": "Message shares non-actionable personal details about the sender."
+    },
+    "extracted_items": [],
+    "sensitive": null
+  },
+  {
+    "message_id": "MSG_0037",
+    "timestamp": "2026-09-02 06:12:00",
+    "sender": "Meera",
+    "masked_message": "One more thing: The review could be Friday afternoon.",
+    "classification": {
+      "message_id": "MSG_0037",
+      "category": "meeting_or_event",
+      "confidence": 0.67,
+      "reason": "Message references a possible event but lacks a complete schedule."
+    },
+    "extracted_items": [
+      {
+        "item_id": "EVENT_007",
+        "type": "event",
+        "title": "Review",
+        "description": "One more thing: The review could be Friday afternoon.",
+        "deadline": null,
+        "time": "afternoon",
+        "person": "Meera",
+        "priority": "medium",
+        "source_message_id": "MSG_0037",
+        "unresolved_fields": [
+          "deadline",
+          "exact_date"
+        ]
+      }
+    ],
+    "sensitive": null
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "total_messages": 900,
+  "classification_counts": {
+    "meeting_or_event": 171,
+    "action_required": 194,
+    "general_information": 230,
+    "sensitive_information": 90,
+    "personal_information": 115,
+    "promotional": 100
+  },
+  "tasks_extracted": 194,
+  "events_extracted": 171,
+  "sensitive_detected": 90
+}

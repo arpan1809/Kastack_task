@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: message-intelligence
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app.main:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: DATASET_DIR
+        value: L1_Candidate_Dataset
