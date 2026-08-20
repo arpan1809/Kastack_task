@@ -4166,5 +4166,442 @@
     "person": "Neha",
     "priority": "medium",
     "source_message_id": "MSG_0900"
+  },
+  {
+    "item_id": "TASK_195",
+    "type": "task",
+    "title": "pay the electricity bill",
+    "description": "Please confirm whether you started to pay the electricity bill.",
+    "deadline": null,
+    "time": null,
+    "person": "Tara",
+    "priority": "medium",
+    "source_message_id": "MSG_0903",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_196",
+    "type": "task",
+    "title": "confirm the interview slot",
+    "description": "Please confirm whether you started to confirm the interview slot.",
+    "deadline": null,
+    "time": null,
+    "person": "Aarav",
+    "priority": "medium",
+    "source_message_id": "MSG_0906",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_197",
+    "type": "task",
+    "title": "upload the assignment",
+    "description": "Please confirm whether you started to upload the assignment.",
+    "deadline": null,
+    "time": null,
+    "person": "Kabir",
+    "priority": "medium",
+    "source_message_id": "MSG_0909",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_198",
+    "type": "task",
+    "title": "complete the Python exercise",
+    "description": "Please confirm whether you started to complete the Python exercise.",
+    "deadline": null,
+    "time": null,
+    "person": "Ananya",
+    "priority": "medium",
+    "source_message_id": "MSG_0912",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_199",
+    "type": "task",
+    "title": "review the privacy checklist",
+    "description": "Please confirm whether you started to review the privacy checklist.",
+    "deadline": null,
+    "time": null,
+    "person": "Ishaan",
+    "priority": "medium",
+    "source_message_id": "MSG_0915",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_200",
+    "type": "task",
+    "title": "email the signed document",
+    "description": "Please confirm whether you started to email the signed document.",
+    "deadline": null,
+    "time": null,
+    "person": "Kabir",
+    "priority": "medium",
+    "source_message_id": "MSG_0918",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_201",
+    "type": "task",
+    "title": "review the privacy checklist",
+    "description": "Follow-up: please confirm whether you started to review the privacy checklist.",
+    "deadline": null,
+    "time": null,
+    "person": "Ishaan",
+    "priority": "medium",
+    "source_message_id": "MSG_0921",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_202",
+    "type": "task",
+    "title": "renew the library book",
+    "description": "Please confirm whether you started to renew the library book.",
+    "deadline": null,
+    "time": null,
+    "person": "Vikram",
+    "priority": "medium",
+    "source_message_id": "MSG_0924",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_203",
+    "type": "task",
+    "title": "email the signed document",
+    "description": "Follow-up: please confirm whether you started to email the signed document.",
+    "deadline": null,
+    "time": null,
+    "person": "Kabir",
+    "priority": "medium",
+    "source_message_id": "MSG_0927",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_204",
+    "type": "task",
+    "title": "complete the onboarding form",
+    "description": "Please confirm whether you started to complete the onboarding form.",
+    "deadline": null,
+    "time": null,
+    "person": "Rohan",
+    "priority": "medium",
+    "source_message_id": "MSG_0930",
+    "unresolved_fields": [
+      "deadline"
+    ]
+  },
+  {
+    "item_id": "TASK_205",
+    "type": "task",
+    "title": "confirm the interview slot is due on 2026-09-28, although the earlier message listed another date",
+    "description": "Please note that confirm the interview slot is due on 2026-09-28, although the earlier message listed another date.",
+    "deadline": "2026-09-28",
+    "time": null,
+    "person": "Aarav",
+    "priority": "medium",
+    "source_message_id": "MSG_0972"
+  },
+  {
+    "item_id": "TASK_206",
+    "type": "task",
+    "title": "review the model results is due on 2026-09-30, although the earlier message listed another date",
+    "description": "Please note that review the model results is due on 2026-09-30, although the earlier message listed another date.",
+    "deadline": "2026-09-30",
+    "time": null,
+    "person": "Neha",
+    "priority": "medium",
+    "source_message_id": "MSG_0974"
+  },
+  {
+    "item_id": "TASK_207",
+    "type": "task",
+    "title": "confirm the interview slot is due on 2026-10-02, although the earlier message listed another date",
+    "description": "Please note that confirm the interview slot is due on 2026-10-02, although the earlier message listed another date.",
+    "deadline": "2026-10-02",
+    "time": null,
+    "person": "Aarav",
+    "priority": "medium",
+    "source_message_id": "MSG_0976"
+  },
+  {
+    "item_id": "TASK_208",
+    "type": "task",
+    "title": "Please note that submit the weekly report is due on 2026-09-28, although the ear",
+    "description": "Please note that submit the weekly report is due on 2026-09-28, although the earlier message listed another date.",
+    "deadline": "2026-09-28",
+    "time": null,
+    "person": "Aarav",
+    "priority": "medium",
+    "source_message_id": "MSG_0978"
+  },
+  {
+    "item_id": "TASK_209",
+    "type": "task",
+    "title": "review the privacy checklist is due on 2026-09-30, although the earlier message listed another date",
+    "description": "Please note that review the privacy checklist is due on 2026-09-30, although the earlier message listed another date.",
+    "deadline": "2026-09-30",
+    "time": null,
+    "person": "Ishaan",
+    "priority": "medium",
+    "source_message_id": "MSG_0980"
+  },
+  {
+    "item_id": "TASK_210",
+    "type": "task",
+    "title": "confirm the interview slot is due on 2026-10-02, although the earlier message listed another date",
+    "description": "Follow-up: please note that confirm the interview slot is due on 2026-10-02, although the earlier message listed another date.",
+    "deadline": "2026-10-02",
+    "time": null,
+    "person": "Aarav",
+    "priority": "medium",
+    "source_message_id": "MSG_0982"
+  },
+  {
+    "item_id": "TASK_211",
+    "type": "task",
+    "title": "verify the dataset labels is due on 2026-09-28, although the earlier message listed another date",
+    "description": "Please note that verify the dataset labels is due on 2026-09-28, although the earlier message listed another date.",
+    "deadline": "2026-09-28",
+    "time": null,
+    "person": "Neha",
+    "priority": "medium",
+    "source_message_id": "MSG_0984"
+  },
+  {
+    "item_id": "TASK_212",
+    "type": "task",
+    "title": "renew the library book is due on 2026-09-30, although the earlier message listed another date",
+    "description": "Please note that renew the library book is due on 2026-09-30, although the earlier message listed another date.",
+    "deadline": "2026-09-30",
+    "time": null,
+    "person": "Vikram",
+    "priority": "medium",
+    "source_message_id": "MSG_0986"
+  },
+  {
+    "item_id": "TASK_213",
+    "type": "task",
+    "title": "call the service centre is due on 2026-10-02, although the earlier message listed another date",
+    "description": "Please note that call the service centre is due on 2026-10-02, although the earlier message listed another date.",
+    "deadline": "2026-10-02",
+    "time": null,
+    "person": "Tara",
+    "priority": "medium",
+    "source_message_id": "MSG_0988"
+  },
+  {
+    "item_id": "TASK_214",
+    "type": "task",
+    "title": "pay the electricity bill is due on 2026-09-28, although the earlier message listed another date",
+    "description": "Please note that pay the electricity bill is due on 2026-09-28, although the earlier message listed another date.",
+    "deadline": "2026-09-28",
+    "time": null,
+    "person": "Tara",
+    "priority": "medium",
+    "source_message_id": "MSG_0990"
+  },
+  {
+    "item_id": "TASK_215",
+    "type": "task",
+    "title": "New task: compare two embedding models by 2026-10-01.",
+    "description": "New task: compare two embedding models by 2026-10-01.",
+    "deadline": "2026-10-01",
+    "time": null,
+    "person": "Mentor",
+    "priority": "medium",
+    "source_message_id": "MSG_1017"
+  },
+  {
+    "item_id": "TASK_216",
+    "type": "task",
+    "title": "New task: document privacy-routing decisions by 2026-10-02.",
+    "description": "New task: document privacy-routing decisions by 2026-10-02.",
+    "deadline": "2026-10-02",
+    "time": null,
+    "person": null,
+    "priority": "medium",
+    "source_message_id": "MSG_1018"
+  },
+  {
+    "item_id": "TASK_217",
+    "type": "task",
+    "title": "New task: create a latency chart by 2026-10-03.",
+    "description": "New task: create a latency chart by 2026-10-03.",
+    "deadline": "2026-10-03",
+    "time": null,
+    "person": "Project Lead",
+    "priority": "medium",
+    "source_message_id": "MSG_1019"
+  },
+  {
+    "item_id": "TASK_218",
+    "type": "task",
+    "title": "New task: test the assistant without internet by 2026-10-05.",
+    "description": "New task: test the assistant without internet by 2026-10-05.",
+    "deadline": "2026-10-05",
+    "time": null,
+    "person": null,
+    "priority": "medium",
+    "source_message_id": "MSG_1021"
+  },
+  {
+    "item_id": "TASK_219",
+    "type": "task",
+    "title": "update the architecture diagram",
+    "description": "New task: update the architecture diagram by 2026-10-06.",
+    "deadline": "2026-10-06",
+    "time": null,
+    "person": "Project Lead",
+    "priority": "medium",
+    "source_message_id": "MSG_1022"
+  },
+  {
+    "item_id": "TASK_220",
+    "type": "task",
+    "title": "New task: measure memory usage by 2026-10-07.",
+    "description": "New task: measure memory usage by 2026-10-07.",
+    "deadline": "2026-10-07",
+    "time": null,
+    "person": "Mentor",
+    "priority": "medium",
+    "source_message_id": "MSG_1023"
+  },
+  {
+    "item_id": "TASK_221",
+    "type": "task",
+    "title": "New task: validate the mandatory queries by 2026-10-09.",
+    "description": "New task: validate the mandatory queries by 2026-10-09.",
+    "deadline": "2026-10-09",
+    "time": null,
+    "person": "Project Lead",
+    "priority": "medium",
+    "source_message_id": "MSG_1025"
+  },
+  {
+    "item_id": "TASK_222",
+    "type": "task",
+    "title": "New task: prepare the offline inference demo by 2026-09-30.",
+    "description": "New task: prepare the offline inference demo by 2026-09-30.",
+    "deadline": "2026-09-30",
+    "time": null,
+    "person": "Mentor",
+    "priority": "medium",
+    "source_message_id": "MSG_1026"
+  },
+  {
+    "item_id": "TASK_223",
+    "type": "task",
+    "title": "Follow-up: new task: compare two embedding models by 2026-10-01.",
+    "description": "Follow-up: new task: compare two embedding models by 2026-10-01.",
+    "deadline": "2026-10-01",
+    "time": null,
+    "person": null,
+    "priority": "medium",
+    "source_message_id": "MSG_1027"
+  },
+  {
+    "item_id": "TASK_224",
+    "type": "task",
+    "title": "Follow-up: new task: create a latency chart by 2026-10-03.",
+    "description": "Follow-up: new task: create a latency chart by 2026-10-03.",
+    "deadline": "2026-10-03",
+    "time": null,
+    "person": "Mentor",
+    "priority": "medium",
+    "source_message_id": "MSG_1029"
+  },
+  {
+    "item_id": "TASK_225",
+    "type": "task",
+    "title": "review the quantization results",
+    "description": "New task: review the quantization results by 2026-10-04.",
+    "deadline": "2026-10-04",
+    "time": null,
+    "person": null,
+    "priority": "medium",
+    "source_message_id": "MSG_1030"
+  },
+  {
+    "item_id": "TASK_226",
+    "type": "task",
+    "title": "Follow-up: new task: test the assistant without internet by 2026-10-05.",
+    "description": "Follow-up: new task: test the assistant without internet by 2026-10-05.",
+    "deadline": "2026-10-05",
+    "time": null,
+    "person": "Project Lead",
+    "priority": "medium",
+    "source_message_id": "MSG_1031"
+  },
+  {
+    "item_id": "TASK_227",
+    "type": "task",
+    "title": "Follow-up: new task: measure memory usage by 2026-10-07.",
+    "description": "Follow-up: new task: measure memory usage by 2026-10-07.",
+    "deadline": "2026-10-07",
+    "time": null,
+    "person": null,
+    "priority": "medium",
+    "source_message_id": "MSG_1033"
+  },
+  {
+    "item_id": "TASK_228",
+    "type": "task",
+    "title": "New task: prepare the L2 presentation by 2026-10-08.",
+    "description": "New task: prepare the L2 presentation by 2026-10-08.",
+    "deadline": "2026-10-08",
+    "time": null,
+    "person": "Project Lead",
+    "priority": "medium",
+    "source_message_id": "MSG_1034"
+  },
+  {
+    "item_id": "TASK_229",
+    "type": "task",
+    "title": "Follow-up: new task: validate the mandatory queries by 2026-10-09.",
+    "description": "Follow-up: new task: validate the mandatory queries by 2026-10-09.",
+    "deadline": "2026-10-09",
+    "time": null,
+    "person": "Mentor",
+    "priority": "medium",
+    "source_message_id": "MSG_1035"
+  },
+  {
+    "item_id": "TASK_230",
+    "type": "task",
+    "title": "update the project tracker is due on 2026-10-06",
+    "description": "One message says Friday, but the latest instruction says update the project tracker is due on 2026-10-06.",
+    "deadline": "2026-10-06",
+    "time": null,
+    "person": "Maya",
+    "priority": "medium",
+    "source_message_id": "DEMO_006"
+  },
+  {
+    "item_id": "TASK_231",
+    "type": "task",
+    "title": "New task: test the optimized assistant in offline mode by 2026-10-09.",
+    "description": "New task: test the optimized assistant in offline mode by 2026-10-09.",
+    "deadline": "2026-10-09",
+    "time": null,
+    "person": "Project Lead",
+    "priority": "medium",
+    "source_message_id": "DEMO_010"
   }
 ]

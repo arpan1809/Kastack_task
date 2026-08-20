@@ -1,14 +1,11 @@
 {
-  "total_messages": 900,
-  "classification_counts": {
-    "meeting_or_event": 171,
-    "action_required": 194,
-    "general_information": 230,
-    "sensitive_information": 90,
-    "personal_information": 115,
-    "promotional": 100
-  },
-  "tasks_extracted": 194,
+  "total_messages": 1104,
+  "l1_messages": 900,
+  "l2_messages": 180,
+  "demo_messages": 24,
+  "tasks_extracted": 231,
   "events_extracted": 171,
-  "sensitive_detected": 90
+  "priorities_computed": 749,
+  "groups_formed": 67,
+  "sensitive_detected": 103
 }

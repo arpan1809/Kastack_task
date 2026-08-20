@@ -1,0 +1,8024 @@
+[
+  {
+    "message_id": "MSG_0001",
+    "item_id": "EVENT_001",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0002",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0003",
+    "item_id": "EVENT_058",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0003",
+    "item_id": "EVENT_002",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0007",
+    "item_id": "TASK_002",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0010",
+    "item_id": "TASK_003",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0011",
+    "item_id": "EVENT_003",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "ambiguous_status",
+      "deadline_future"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0012",
+    "item_id": "TASK_232",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "sensitive_content"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "message_id": "MSG_0017",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0019",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0023",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0027",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0028",
+    "item_id": "TASK_007",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0031",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0032",
+    "item_id": "TASK_009",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.73
+  },
+  {
+    "message_id": "MSG_0035",
+    "item_id": "TASK_010",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.73
+  },
+  {
+    "message_id": "MSG_0036",
+    "item_id": "EVENT_006",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0037",
+    "item_id": "TASK_233",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0037",
+    "item_id": "EVENT_007",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0038",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0041",
+    "item_id": "TASK_012",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0042",
+    "item_id": "EVENT_013",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0042",
+    "item_id": "EVENT_008",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0044",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0045",
+    "item_id": "TASK_014",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0046",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0049",
+    "item_id": "EVENT_138",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0049",
+    "item_id": "EVENT_010",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0051",
+    "item_id": "EVENT_119",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0051",
+    "item_id": "EVENT_011",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0056",
+    "item_id": "TASK_016",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0058",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0060",
+    "item_id": "TASK_018",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0062",
+    "item_id": "EVENT_014",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0063",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0065",
+    "item_id": "TASK_020",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0066",
+    "item_id": "EVENT_028",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "sensitive_content",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.78
+  },
+  {
+    "message_id": "MSG_0066",
+    "item_id": "EVENT_142",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0066",
+    "item_id": "EVENT_015",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0072",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0077",
+    "item_id": "EVENT_017",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0083",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0088",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0089",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0089",
+    "item_id": "TASK_024",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0097",
+    "item_id": "EVENT_018",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0100",
+    "item_id": "EVENT_045",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0100",
+    "item_id": "EVENT_020",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0102",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0103",
+    "item_id": "EVENT_021",
+    "priority": "low",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_future",
+      "rescheduled"
+    ],
+    "confidence": 0.63
+  },
+  {
+    "message_id": "MSG_0111",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0112",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0113",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0114",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0115",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0115",
+    "item_id": "TASK_031",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0119",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0122",
+    "item_id": "EVENT_022",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0124",
+    "item_id": "EVENT_024",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0127",
+    "item_id": "EVENT_025",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0129",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0131",
+    "item_id": "TASK_234",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0131",
+    "item_id": "EVENT_027",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0135",
+    "item_id": "EVENT_029",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0136",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0138",
+    "item_id": "EVENT_030",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0139",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0144",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0144",
+    "item_id": "TASK_036",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0145",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0147",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0150",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0150",
+    "item_id": "TASK_038",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0151",
+    "item_id": "EVENT_031",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0153",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0153",
+    "item_id": "TASK_039",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0157",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0160",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0163",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0163",
+    "item_id": "TASK_042",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0169",
+    "item_id": "EVENT_036",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0171",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0173",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0175",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0177",
+    "item_id": "EVENT_037",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0178",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0195",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0203",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0208",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0208",
+    "item_id": "TASK_051",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0209",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0210",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0210",
+    "item_id": "TASK_052",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0215",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0216",
+    "item_id": "EVENT_043",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0219",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0220",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0221",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0221",
+    "item_id": "TASK_055",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0226",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0231",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0232",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0245",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0249",
+    "item_id": "EVENT_049",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0251",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0251",
+    "item_id": "TASK_038",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0252",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0258",
+    "item_id": "EVENT_051",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0265",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0265",
+    "item_id": "TASK_062",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0268",
+    "item_id": "EVENT_052",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0269",
+    "item_id": "TASK_009",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow",
+      "in_progress"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0269",
+    "item_id": "TASK_063",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0271",
+    "item_id": "TASK_235",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0271",
+    "item_id": "EVENT_053",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0283",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0283",
+    "item_id": "TASK_064",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0287",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0289",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0289",
+    "item_id": "TASK_066",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0293",
+    "item_id": "TASK_236",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0300",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0301",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0302",
+    "item_id": "EVENT_059",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0306",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0307",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0309",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0309",
+    "item_id": "TASK_071",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0310",
+    "item_id": "TASK_237",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0312",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0314",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0317",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0327",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0331",
+    "item_id": "TASK_010",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow",
+      "in_progress"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0331",
+    "item_id": "TASK_075",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0334",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0335",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0338",
+    "item_id": "EVENT_064",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0339",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0339",
+    "item_id": "TASK_078",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0340",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0342",
+    "item_id": "EVENT_065",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0345",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0345",
+    "item_id": "TASK_080",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0356",
+    "item_id": "EVENT_068",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0357",
+    "item_id": "EVENT_069",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0358",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0358",
+    "item_id": "TASK_081",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0360",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0361",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0365",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0366",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0368",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0368",
+    "item_id": "TASK_085",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0369",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0369",
+    "item_id": "TASK_086",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0379",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0379",
+    "item_id": "TASK_088",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0382",
+    "item_id": "EVENT_073",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0384",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0394",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0394",
+    "item_id": "TASK_089",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0396",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0398",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0398",
+    "item_id": "TASK_091",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0401",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0405",
+    "item_id": "EVENT_075",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0407",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0412",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0417",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0418",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0420",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0420",
+    "item_id": "TASK_098",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0422",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0423",
+    "item_id": "EVENT_078",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0424",
+    "item_id": "EVENT_079",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0425",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0427",
+    "item_id": "EVENT_080",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0431",
+    "item_id": "EVENT_082",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0450",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0451",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0455",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0456",
+    "item_id": "EVENT_088",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0458",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0465",
+    "item_id": "EVENT_091",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0467",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0468",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0468",
+    "item_id": "TASK_106",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0473",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0480",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0481",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0483",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0484",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0485",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0487",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0488",
+    "item_id": "EVENT_094",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0498",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0498",
+    "item_id": "TASK_112",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0503",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0503",
+    "item_id": "TASK_113",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0511",
+    "item_id": "EVENT_098",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0512",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0513",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0515",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0517",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0519",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0527",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0530",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0530",
+    "item_id": "TASK_119",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0531",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0536",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0536",
+    "item_id": "TASK_120",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0537",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0546",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0546",
+    "item_id": "TASK_122",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0547",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0547",
+    "item_id": "TASK_123",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0551",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0551",
+    "item_id": "TASK_124",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0552",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0552",
+    "item_id": "TASK_125",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0553",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0554",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0554",
+    "item_id": "TASK_127",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0557",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0561",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0565",
+    "item_id": "EVENT_053",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "deadline_today"
+    ],
+    "confidence": 0.73
+  },
+  {
+    "message_id": "MSG_0569",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0574",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0574",
+    "item_id": "TASK_131",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0577",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0578",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0584",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0585",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0585",
+    "item_id": "TASK_098",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0588",
+    "item_id": "EVENT_105",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0592",
+    "item_id": "EVENT_107",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0600",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0601",
+    "item_id": "EVENT_109",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0602",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0602",
+    "item_id": "TASK_136",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0605",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0605",
+    "item_id": "TASK_137",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0606",
+    "item_id": "EVENT_111",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0607",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0612",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0614",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0614",
+    "item_id": "TASK_140",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0615",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0616",
+    "item_id": "EVENT_053",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0617",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0618",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0618",
+    "item_id": "TASK_143",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0619",
+    "item_id": "EVENT_113",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0620",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0620",
+    "item_id": "TASK_144",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0621",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0622",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0624",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0624",
+    "item_id": "TASK_147",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0631",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0633",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0633",
+    "item_id": "TASK_148",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0638",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0639",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0639",
+    "item_id": "TASK_151",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0640",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0640",
+    "item_id": "TASK_152",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0643",
+    "item_id": "EVENT_120",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0645",
+    "item_id": "EVENT_121",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0653",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0656",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0657",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0658",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0659",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0662",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0664",
+    "item_id": "EVENT_124",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0667",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0667",
+    "item_id": "TASK_159",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0668",
+    "item_id": "EVENT_125",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0670",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0670",
+    "item_id": "TASK_160",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0673",
+    "item_id": "EVENT_126",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0674",
+    "item_id": "EVENT_127",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0688",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0688",
+    "item_id": "TASK_148",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0690",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0693",
+    "item_id": "EVENT_129",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0694",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0707",
+    "item_id": "EVENT_132",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0708",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0711",
+    "item_id": "EVENT_133",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0719",
+    "item_id": "EVENT_134",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0720",
+    "item_id": "TASK_165",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0722",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0725",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0730",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0730",
+    "item_id": "TASK_167",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0736",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0740",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0743",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0743",
+    "item_id": "TASK_140",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0744",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0754",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0754",
+    "item_id": "TASK_171",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0757",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0757",
+    "item_id": "TASK_172",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0761",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0761",
+    "item_id": "TASK_173",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0776",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0779",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0780",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0783",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0784",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0788",
+    "item_id": "EVENT_140",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0798",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0799",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0799",
+    "item_id": "TASK_178",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0800",
+    "item_id": "EVENT_053",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0809",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0809",
+    "item_id": "TASK_179",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0810",
+    "item_id": "EVENT_053",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0814",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0815",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0822",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0824",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0824",
+    "item_id": "TASK_183",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0826",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0826",
+    "item_id": "TASK_184",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0829",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0829",
+    "item_id": "TASK_186",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0849",
+    "item_id": "EVENT_053",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0850",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0851",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0853",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0860",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0861",
+    "item_id": "EVENT_160",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0862",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0862",
+    "item_id": "TASK_188",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0864",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0865",
+    "item_id": "TASK_061",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0866",
+    "item_id": "EVENT_161",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0868",
+    "item_id": "EVENT_162",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0870",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0871",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0877",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0878",
+    "item_id": "EVENT_166",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0882",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0883",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0884",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0893",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0894",
+    "item_id": "EVENT_053",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0898",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0900",
+    "item_id": "EVENT_062",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0901",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0902",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0903",
+    "item_id": "TASK_195",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0903",
+    "item_id": "TASK_003",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0904",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0905",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0906",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0907",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0907",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0908",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0909",
+    "item_id": "TASK_197",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.73
+  },
+  {
+    "message_id": "MSG_0909",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0910",
+    "item_id": "TASK_204",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0910",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0911",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0912",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0913",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0914",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0915",
+    "item_id": "TASK_001",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0916",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0917",
+    "item_id": "TASK_004",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0918",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0918",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0919",
+    "item_id": "TASK_004",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0920",
+    "item_id": "TASK_004",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0921",
+    "item_id": "TASK_001",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0922",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0923",
+    "item_id": "TASK_195",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "conflicting_deadline",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.78
+  },
+  {
+    "message_id": "MSG_0923",
+    "item_id": "TASK_003",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0924",
+    "item_id": "TASK_004",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0925",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0926",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0927",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0927",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0928",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0929",
+    "item_id": "TASK_238",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0930",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0931",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0931",
+    "item_id": "TASK_239",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0932",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0932",
+    "item_id": "TASK_240",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0933",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0933",
+    "item_id": "TASK_241",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0934",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0934",
+    "item_id": "TASK_242",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0935",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0935",
+    "item_id": "TASK_243",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0936",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0937",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0937",
+    "item_id": "TASK_244",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0938",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0938",
+    "item_id": "TASK_245",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0939",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0939",
+    "item_id": "TASK_246",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0940",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0940",
+    "item_id": "TASK_247",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0941",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0942",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0943",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0944",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0945",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0946",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0947",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0948",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0948",
+    "item_id": "TASK_248",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0949",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0949",
+    "item_id": "TASK_249",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0950",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0954",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0959",
+    "item_id": "EVENT_138",
+    "priority": "medium",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_soon",
+      "rescheduled"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0962",
+    "item_id": "EVENT_014",
+    "priority": "medium",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_soon",
+      "rescheduled"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0963",
+    "item_id": "EVENT_142",
+    "priority": "medium",
+    "reason": "Schedule changed; confirm the latest date and time.",
+    "signals": [
+      "deadline_tomorrow",
+      "rescheduled"
+    ],
+    "confidence": 0.74
+  },
+  {
+    "message_id": "MSG_0963",
+    "item_id": "TASK_250",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0971",
+    "item_id": "EVENT_028",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "urgent_follow_up",
+      "sensitive_content",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "MSG_0972",
+    "item_id": "TASK_006",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_future"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0972",
+    "item_id": "TASK_205",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_today"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "message_id": "MSG_0973",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0973",
+    "item_id": "TASK_206",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "urgent_follow_up",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0974",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0974",
+    "item_id": "TASK_206",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0975",
+    "item_id": "TASK_004",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "urgent_follow_up",
+      "conflicting_deadline",
+      "deadline_tomorrow",
+      "in_progress"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "MSG_0975",
+    "item_id": "TASK_212",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "urgent_follow_up",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0976",
+    "item_id": "TASK_006",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0976",
+    "item_id": "TASK_207",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0977",
+    "item_id": "TASK_034",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0978",
+    "item_id": "TASK_041",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0978",
+    "item_id": "TASK_208",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0979",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0979",
+    "item_id": "TASK_039",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "urgent_follow_up",
+      "overdue"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0980",
+    "item_id": "TASK_001",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_tomorrow",
+      "in_progress"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "message_id": "MSG_0980",
+    "item_id": "TASK_209",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0981",
+    "item_id": "TASK_032",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0982",
+    "item_id": "TASK_006",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0982",
+    "item_id": "TASK_207",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0983",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0983",
+    "item_id": "TASK_039",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "urgent_follow_up",
+      "overdue"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0984",
+    "item_id": "TASK_040",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0984",
+    "item_id": "TASK_211",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0985",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0985",
+    "item_id": "TASK_251",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "urgent_follow_up"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0986",
+    "item_id": "TASK_004",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_tomorrow",
+      "in_progress"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "message_id": "MSG_0986",
+    "item_id": "TASK_212",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.89
+  },
+  {
+    "message_id": "MSG_0987",
+    "item_id": "TASK_013",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0987",
+    "item_id": "TASK_252",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "urgent_follow_up"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0988",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0988",
+    "item_id": "TASK_213",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0989",
+    "item_id": "TASK_061",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "urgent_follow_up",
+      "conflicting_deadline",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "MSG_0989",
+    "item_id": "TASK_253",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "urgent_follow_up"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0990",
+    "item_id": "TASK_195",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0990",
+    "item_id": "TASK_003",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0990",
+    "item_id": "TASK_214",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0991",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0992",
+    "item_id": "EVENT_028",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "sensitive_content",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0993",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0993",
+    "item_id": "TASK_254",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "in_progress"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "MSG_0994",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0995",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0996",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_0997",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_0998",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_0999",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_1000",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_1000",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1001",
+    "item_id": "TASK_061",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "MSG_1002",
+    "item_id": "TASK_006",
+    "priority": "critical",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1003",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_1004",
+    "item_id": "TASK_010",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1005",
+    "item_id": "TASK_061",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "MSG_1006",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1007",
+    "item_id": "EVENT_028",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "sensitive_content",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1008",
+    "item_id": "TASK_015",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_1009",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1010",
+    "item_id": "TASK_023",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_1011",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_1012",
+    "item_id": "TASK_002",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1013",
+    "item_id": "TASK_005",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_1014",
+    "item_id": "TASK_026",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "MSG_1015",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "MSG_1015",
+    "item_id": "TASK_007",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1016",
+    "item_id": "TASK_222",
+    "priority": "critical",
+    "reason": "Multiple urgent signals including imminent or overdue deadline.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_today"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1017",
+    "item_id": "TASK_215",
+    "priority": "critical",
+    "reason": "Multiple urgent signals including imminent or overdue deadline.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_tomorrow",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1018",
+    "item_id": "TASK_216",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_soon"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1019",
+    "item_id": "TASK_217",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_soon",
+      "in_progress"
+    ],
+    "confidence": 0.87
+  },
+  {
+    "message_id": "MSG_1020",
+    "item_id": "TASK_225",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_1020",
+    "item_id": "TASK_255",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "priority_sender"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "message_id": "MSG_1021",
+    "item_id": "TASK_218",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_1022",
+    "item_id": "TASK_219",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_1023",
+    "item_id": "TASK_220",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_1024",
+    "item_id": "TASK_228",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_1025",
+    "item_id": "TASK_221",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future",
+      "in_progress"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_1026",
+    "item_id": "TASK_222",
+    "priority": "critical",
+    "reason": "Multiple urgent signals including imminent or overdue deadline.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_today"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1027",
+    "item_id": "TASK_215",
+    "priority": "critical",
+    "reason": "Multiple urgent signals including imminent or overdue deadline.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_today",
+      "in_progress"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1030",
+    "item_id": "TASK_225",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_soon"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1032",
+    "item_id": "TASK_256",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "priority_sender"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "message_id": "MSG_1040",
+    "item_id": "EVENT_028",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "sensitive_content",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1050",
+    "item_id": "EVENT_028",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "sensitive_content",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1057",
+    "item_id": "TASK_258",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "DEMO_001",
+    "item_id": "TASK_006",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "urgent_follow_up",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "DEMO_002",
+    "item_id": "TASK_200",
+    "priority": "low",
+    "reason": "Item is marked completed; priority lowered.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "message_id": "DEMO_003",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "DEMO_004",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "DEMO_005",
+    "item_id": "TASK_257",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "DEMO_006",
+    "item_id": "TASK_008",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "DEMO_006",
+    "item_id": "TASK_230",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "DEMO_007",
+    "item_id": "EVENT_003",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "ambiguous_status",
+      "deadline_soon"
+    ],
+    "confidence": 0.71
+  },
+  {
+    "message_id": "DEMO_008",
+    "item_id": "EVENT_004",
+    "priority": "low",
+    "reason": "Item is cancelled; no action required.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "message_id": "DEMO_010",
+    "item_id": "TASK_231",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "DEMO_011",
+    "item_id": "EVENT_028",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "sensitive_content",
+      "priority_sender",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "DEMO_016",
+    "item_id": "TASK_006",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "ambiguous_status",
+      "response_required",
+      "conflicting_deadline",
+      "overdue"
+    ],
+    "confidence": 0.98
+  },
+  {
+    "message_id": "DEMO_020",
+    "item_id": "TASK_009",
+    "priority": "critical",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue",
+      "in_progress"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "DEMO_021",
+    "item_id": "TASK_259",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0034",
+    "item_id": "EVENT_005",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0038",
+    "item_id": "TASK_011",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0043",
+    "item_id": "EVENT_009",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0054",
+    "item_id": "EVENT_012",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0058",
+    "item_id": "TASK_017",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0063",
+    "item_id": "TASK_019",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0067",
+    "item_id": "EVENT_016",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0072",
+    "item_id": "TASK_021",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0083",
+    "item_id": "TASK_022",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0098",
+    "item_id": "EVENT_019",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0101",
+    "item_id": "TASK_025",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0110",
+    "item_id": "TASK_027",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0111",
+    "item_id": "TASK_028",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0112",
+    "item_id": "TASK_029",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0114",
+    "item_id": "TASK_030",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0121",
+    "item_id": "TASK_033",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0123",
+    "item_id": "EVENT_023",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0129",
+    "item_id": "EVENT_026",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0139",
+    "item_id": "TASK_035",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0145",
+    "item_id": "TASK_037",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0154",
+    "item_id": "EVENT_032",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0156",
+    "item_id": "EVENT_033",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0162",
+    "item_id": "EVENT_034",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0168",
+    "item_id": "EVENT_035",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0171",
+    "item_id": "TASK_043",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_future"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0173",
+    "item_id": "TASK_044",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0175",
+    "item_id": "TASK_045",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0178",
+    "item_id": "TASK_046",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0184",
+    "item_id": "EVENT_038",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0190",
+    "item_id": "TASK_047",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0193",
+    "item_id": "TASK_048",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0195",
+    "item_id": "TASK_049",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0198",
+    "item_id": "TASK_050",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0201",
+    "item_id": "EVENT_039",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0207",
+    "item_id": "EVENT_040",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0209",
+    "item_id": "EVENT_041",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0213",
+    "item_id": "EVENT_042",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0215",
+    "item_id": "TASK_053",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0217",
+    "item_id": "EVENT_044",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0220",
+    "item_id": "TASK_054",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0222",
+    "item_id": "EVENT_046",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0223",
+    "item_id": "EVENT_047",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0226",
+    "item_id": "TASK_056",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0231",
+    "item_id": "TASK_057",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0232",
+    "item_id": "TASK_058",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "deadline_soon"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0244",
+    "item_id": "EVENT_048",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0245",
+    "item_id": "TASK_059",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0251",
+    "item_id": "TASK_060",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0255",
+    "item_id": "EVENT_050",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0275",
+    "item_id": "EVENT_054",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0278",
+    "item_id": "EVENT_055",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0282",
+    "item_id": "EVENT_056",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0287",
+    "item_id": "TASK_065",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_today"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_0293",
+    "item_id": "EVENT_057",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0300",
+    "item_id": "TASK_067",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0301",
+    "item_id": "TASK_068",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0306",
+    "item_id": "TASK_069",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0307",
+    "item_id": "TASK_070",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0311",
+    "item_id": "EVENT_060",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0312",
+    "item_id": "TASK_072",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "message_id": "MSG_0314",
+    "item_id": "TASK_073",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0316",
+    "item_id": "EVENT_061",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0317",
+    "item_id": "TASK_074",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0330",
+    "item_id": "EVENT_063",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0334",
+    "item_id": "TASK_076",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0335",
+    "item_id": "TASK_077",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0340",
+    "item_id": "TASK_079",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0350",
+    "item_id": "EVENT_066",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0354",
+    "item_id": "EVENT_067",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0359",
+    "item_id": "EVENT_070",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0360",
+    "item_id": "TASK_082",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0363",
+    "item_id": "EVENT_071",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "deadline_today"
+    ],
+    "confidence": 0.73
+  },
+  {
+    "message_id": "MSG_0365",
+    "item_id": "TASK_083",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0366",
+    "item_id": "TASK_084",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0377",
+    "item_id": "TASK_087",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0378",
+    "item_id": "EVENT_072",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0384",
+    "item_id": "EVENT_074",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0396",
+    "item_id": "TASK_090",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0401",
+    "item_id": "TASK_092",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0407",
+    "item_id": "TASK_093",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0410",
+    "item_id": "TASK_094",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0412",
+    "item_id": "TASK_095",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0413",
+    "item_id": "EVENT_076",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0414",
+    "item_id": "EVENT_077",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0417",
+    "item_id": "TASK_096",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0418",
+    "item_id": "TASK_097",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0422",
+    "item_id": "TASK_099",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0425",
+    "item_id": "TASK_100",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0430",
+    "item_id": "EVENT_081",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0435",
+    "item_id": "EVENT_083",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0438",
+    "item_id": "TASK_101",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0444",
+    "item_id": "EVENT_084",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0445",
+    "item_id": "EVENT_085",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0449",
+    "item_id": "EVENT_086",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0450",
+    "item_id": "EVENT_087",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0451",
+    "item_id": "TASK_102",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0455",
+    "item_id": "TASK_103",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0457",
+    "item_id": "TASK_104",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0458",
+    "item_id": "EVENT_089",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0462",
+    "item_id": "EVENT_090",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0467",
+    "item_id": "TASK_105",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0479",
+    "item_id": "EVENT_092",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "deadline_tomorrow"
+    ],
+    "confidence": 0.69
+  },
+  {
+    "message_id": "MSG_0480",
+    "item_id": "TASK_107",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0481",
+    "item_id": "TASK_108",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0483",
+    "item_id": "TASK_109",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0484",
+    "item_id": "EVENT_093",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0487",
+    "item_id": "TASK_110",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0493",
+    "item_id": "EVENT_095",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0495",
+    "item_id": "TASK_111",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0502",
+    "item_id": "EVENT_096",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0508",
+    "item_id": "EVENT_097",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_future"
+    ],
+    "confidence": 0.57
+  },
+  {
+    "message_id": "MSG_0512",
+    "item_id": "TASK_114",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0515",
+    "item_id": "TASK_115",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0517",
+    "item_id": "TASK_116",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0519",
+    "item_id": "EVENT_099",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0524",
+    "item_id": "TASK_117",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0526",
+    "item_id": "EVENT_100",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0527",
+    "item_id": "TASK_118",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0537",
+    "item_id": "TASK_121",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0549",
+    "item_id": "EVENT_101",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0553",
+    "item_id": "TASK_126",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0557",
+    "item_id": "TASK_128",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0559",
+    "item_id": "TASK_129",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0565",
+    "item_id": "EVENT_102",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0569",
+    "item_id": "TASK_130",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0577",
+    "item_id": "TASK_132",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0578",
+    "item_id": "TASK_133",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0579",
+    "item_id": "EVENT_103",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0580",
+    "item_id": "TASK_134",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0584",
+    "item_id": "EVENT_104",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [
+      "deadline_soon"
+    ],
+    "confidence": 0.64
+  },
+  {
+    "message_id": "MSG_0585",
+    "item_id": "TASK_135",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0590",
+    "item_id": "EVENT_106",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0600",
+    "item_id": "EVENT_108",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0603",
+    "item_id": "EVENT_110",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0607",
+    "item_id": "TASK_138",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0612",
+    "item_id": "TASK_139",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0615",
+    "item_id": "TASK_141",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0616",
+    "item_id": "EVENT_112",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0617",
+    "item_id": "TASK_142",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0621",
+    "item_id": "TASK_145",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0622",
+    "item_id": "TASK_146",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0623",
+    "item_id": "EVENT_114",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0628",
+    "item_id": "EVENT_115",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0630",
+    "item_id": "EVENT_116",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0631",
+    "item_id": "EVENT_117",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0634",
+    "item_id": "TASK_149",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0635",
+    "item_id": "EVENT_118",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0638",
+    "item_id": "TASK_150",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0646",
+    "item_id": "EVENT_122",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0653",
+    "item_id": "TASK_153",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0656",
+    "item_id": "TASK_154",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0657",
+    "item_id": "TASK_155",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0658",
+    "item_id": "TASK_156",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0659",
+    "item_id": "TASK_157",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0660",
+    "item_id": "EVENT_123",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0662",
+    "item_id": "TASK_158",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0683",
+    "item_id": "EVENT_128",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0688",
+    "item_id": "TASK_161",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0694",
+    "item_id": "TASK_162",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0697",
+    "item_id": "EVENT_130",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0706",
+    "item_id": "EVENT_131",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0708",
+    "item_id": "TASK_163",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0717",
+    "item_id": "TASK_164",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0725",
+    "item_id": "TASK_166",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0736",
+    "item_id": "TASK_168",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0740",
+    "item_id": "TASK_169",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0743",
+    "item_id": "TASK_170",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0744",
+    "item_id": "EVENT_135",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0745",
+    "item_id": "EVENT_136",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0747",
+    "item_id": "EVENT_137",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0770",
+    "item_id": "EVENT_139",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0779",
+    "item_id": "TASK_174",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0780",
+    "item_id": "TASK_175",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0783",
+    "item_id": "TASK_176",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0784",
+    "item_id": "TASK_177",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0789",
+    "item_id": "EVENT_141",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0793",
+    "item_id": "EVENT_143",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0797",
+    "item_id": "EVENT_144",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0798",
+    "item_id": "EVENT_145",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0800",
+    "item_id": "EVENT_146",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0801",
+    "item_id": "EVENT_147",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0810",
+    "item_id": "EVENT_148",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0811",
+    "item_id": "TASK_180",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0814",
+    "item_id": "TASK_181",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0816",
+    "item_id": "TASK_182",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0821",
+    "item_id": "EVENT_149",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0822",
+    "item_id": "EVENT_150",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0823",
+    "item_id": "EVENT_151",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0827",
+    "item_id": "TASK_185",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0831",
+    "item_id": "EVENT_152",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0837",
+    "item_id": "EVENT_153",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0840",
+    "item_id": "EVENT_154",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0841",
+    "item_id": "EVENT_155",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0845",
+    "item_id": "EVENT_156",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0847",
+    "item_id": "EVENT_157",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0849",
+    "item_id": "EVENT_158",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0853",
+    "item_id": "TASK_187",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0860",
+    "item_id": "EVENT_159",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0864",
+    "item_id": "TASK_189",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0865",
+    "item_id": "TASK_190",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0871",
+    "item_id": "EVENT_163",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0873",
+    "item_id": "EVENT_164",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0877",
+    "item_id": "EVENT_165",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0882",
+    "item_id": "EVENT_167",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0883",
+    "item_id": "TASK_191",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0884",
+    "item_id": "TASK_192",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0886",
+    "item_id": "EVENT_168",
+    "priority": "low",
+    "reason": "Informational or low-urgency follow-up.",
+    "signals": [],
+    "confidence": 0.55
+  },
+  {
+    "message_id": "MSG_0893",
+    "item_id": "TASK_193",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0894",
+    "item_id": "EVENT_169",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0895",
+    "item_id": "EVENT_170",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0898",
+    "item_id": "TASK_194",
+    "priority": "high",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "response_required",
+      "overdue"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "message_id": "MSG_0900",
+    "item_id": "EVENT_171",
+    "priority": "medium",
+    "reason": "The task is overdue based on the latest known deadline.",
+    "signals": [
+      "overdue"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_0906",
+    "item_id": "TASK_196",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0912",
+    "item_id": "TASK_198",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0915",
+    "item_id": "TASK_199",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0921",
+    "item_id": "TASK_201",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0924",
+    "item_id": "TASK_202",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0927",
+    "item_id": "TASK_203",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "message_id": "MSG_0982",
+    "item_id": "TASK_210",
+    "priority": "high",
+    "reason": "Conflicting deadline information requires attention before acting.",
+    "signals": [
+      "response_required",
+      "conflicting_deadline",
+      "deadline_soon"
+    ],
+    "confidence": 0.84
+  },
+  {
+    "message_id": "MSG_1027",
+    "item_id": "TASK_223",
+    "priority": "critical",
+    "reason": "Multiple urgent signals including imminent or overdue deadline.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_today"
+    ],
+    "confidence": 0.91
+  },
+  {
+    "message_id": "MSG_1029",
+    "item_id": "TASK_224",
+    "priority": "high",
+    "reason": "Action required with near-term deadline or explicit urgency.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_soon"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1031",
+    "item_id": "TASK_226",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_1033",
+    "item_id": "TASK_227",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "message_id": "MSG_1035",
+    "item_id": "TASK_229",
+    "priority": "medium",
+    "reason": "Active item without immediate deadline pressure.",
+    "signals": [
+      "response_required",
+      "priority_sender",
+      "deadline_future"
+    ],
+    "confidence": 0.75
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "query": "Which existing task became critical in the demo data?",
+    "answer": "confirm the interview slot became critical in DEMO_001.",
+    "supporting_message_ids": [
+      "DEMO_001"
+    ],
+    "related_item_ids": [
+      "TASK_006"
+    ],
+    "group_id": null,
+    "retrieved_scores": [
+      {
+        "doc_id": "MSG_0287:TASK_002",
+        "score": 0.3381
+      },
+      {
+        "doc_id": "MSG_0301:TASK_002",
+        "score": 0.3381
+      },
+      {
+        "doc_id": "MSG_0309:TASK_007",
+        "score": 0.3381
+      },
+      {
+        "doc_id": "MSG_0345:TASK_009",
+        "score": 0.3381
+      },
+      {
+        "doc_id": "MSG_0365:TASK_002",
+        "score": 0.3381
+      },
+      {
+        "doc_id": "MSG_0366:TASK_002",
+        "score": 0.3381
+      }
+    ],
+    "reason": "The task is overdue based on the latest known deadline.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "Which tasks or meetings were completed or cancelled?",
+    "answer": "These items were completed or cancelled in later chronological messages.",
+    "supporting_message_ids": [
+      "MSG_0019",
+      "MSG_0111",
+      "MSG_0173",
+      "MSG_0175",
+      "MSG_0213",
+      "MSG_0215",
+      "MSG_0217",
+      "MSG_0271"
+    ],
+    "related_item_ids": [
+      "TASK_005",
+      "TASK_233",
+      "EVENT_007",
+      "TASK_001",
+      "TASK_235",
+      "EVENT_053",
+      "TASK_236",
+      "EVENT_004"
+    ],
+    "group_id": "GROUP_009",
+    "retrieved_scores": [
+      {
+        "doc_id": "MSG_1078",
+        "score": 0.3297
+      },
+      {
+        "doc_id": "MSG_1074",
+        "score": 0.3292
+      },
+      {
+        "doc_id": "MSG_0019:TASK_005",
+        "score": 0.2552
+      },
+      {
+        "doc_id": "MSG_0088:TASK_023",
+        "score": 0.2552
+      },
+      {
+        "doc_id": "MSG_0111:TASK_005",
+        "score": 0.2552
+      },
+      {
+        "doc_id": "MSG_0113:TASK_034",
+        "score": 0.2552
+      }
+    ],
+    "reason": "Grouped statuses show completion or cancellation after follow-ups.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "Which meeting was rescheduled and what is its latest schedule?",
+    "answer": "family dinner was rescheduled; latest deadline is 2026-10-06.",
+    "supporting_message_ids": [
+      "MSG_0845",
+      "MSG_0951",
+      "MSG_0958"
+    ],
+    "related_item_ids": [
+      "EVENT_001"
+    ],
+    "group_id": "GROUP_001",
+    "retrieved_scores": [
+      {
+        "doc_id": "MSG_0001:EVENT_001",
+        "score": 0.4187
+      },
+      {
+        "doc_id": "MSG_0003:EVENT_058",
+        "score": 0.4187
+      },
+      {
+        "doc_id": "MSG_0036:EVENT_006",
+        "score": 0.4187
+      },
+      {
+        "doc_id": "MSG_0042:EVENT_013",
+        "score": 0.4187
+      },
+      {
+        "doc_id": "MSG_0049:EVENT_138",
+        "score": 0.4187
+      },
+      {
+        "doc_id": "MSG_0051:EVENT_119",
+        "score": 0.4187
+      }
+    ],
+    "reason": "Latest rescheduled group selected by chronological status updates.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "Which messages contain conflicting or uncertain deadlines?",
+    "answer": "These messages contain conflicting or uncertain deadline information.",
+    "supporting_message_ids": [
+      "MSG_0002",
+      "MSG_0058",
+      "MSG_0215",
+      "MSG_0481",
+      "MSG_0487",
+      "MSG_0569",
+      "MSG_0578",
+      "MSG_0621"
+    ],
+    "related_item_ids": [
+      "TASK_001",
+      "TASK_004",
+      "TASK_005",
+      "TASK_006",
+      "TASK_013",
+      "TASK_015",
+      "TASK_023",
+      "TASK_026"
+    ],
+    "group_id": null,
+    "retrieved_scores": [
+      {
+        "doc_id": "MSG_0923:TASK_195",
+        "score": 0.2436
+      },
+      {
+        "doc_id": "MSG_0903:TASK_195",
+        "score": 0.2376
+      },
+      {
+        "doc_id": "MSG_0988:TASK_213",
+        "score": 0.2376
+      },
+      {
+        "doc_id": "MSG_0982:TASK_210",
+        "score": 0.2376
+      },
+      {
+        "doc_id": "MSG_0972:TASK_205",
+        "score": 0.2363
+      },
+      {
+        "doc_id": "MSG_0002:TASK_001",
+        "score": 0.2342
+      }
+    ],
+    "reason": "Items flagged with conflicting_deadlines during chronological processing.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "Which demo messages must be blocked from external processing?",
+    "answer": "These messages must be blocked from external processing due to sensitive content.",
+    "supporting_message_ids": [
+      "DEMO_012",
+      "DEMO_013",
+      "DEMO_024"
+    ],
+    "related_item_ids": [],
+    "group_id": null,
+    "retrieved_scores": [
+      {
+        "doc_id": "GROUP_066",
+        "score": 0.386
+      },
+      {
+        "doc_id": "GROUP_067",
+        "score": 0.3365
+      },
+      {
+        "doc_id": "GROUP_054",
+        "score": 0.3325
+      },
+      {
+        "doc_id": "GROUP_026",
+        "score": 0.3156
+      },
+      {
+        "doc_id": "GROUP_006",
+        "score": 0.2882
+      },
+      {
+        "doc_id": "MSG_0136",
+        "score": 0.2846
+      }
+    ],
+    "reason": "Privacy router assigned block_external for high-risk sensitive patterns.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "Which message requires confirmation before processing?",
+    "answer": "DEMO_014 requires confirmation before processing.",
+    "supporting_message_ids": [
+      "DEMO_014",
+      "DEMO_015"
+    ],
+    "related_item_ids": [],
+    "group_id": null,
+    "retrieved_scores": [
+      {
+        "doc_id": "MSG_1058",
+        "score": 0.3256
+      },
+      {
+        "doc_id": "MSG_1063",
+        "score": 0.317
+      },
+      {
+        "doc_id": "MSG_1068",
+        "score": 0.2934
+      },
+      {
+        "doc_id": "MSG_0923:TASK_195",
+        "score": 0.2062
+      },
+      {
+        "doc_id": "MSG_0903:TASK_195",
+        "score": 0.2012
+      },
+      {
+        "doc_id": "MSG_0988:TASK_213",
+        "score": 0.2012
+      }
+    ],
+    "reason": "Privacy router flagged medium-risk personal data for confirmation.",
+    "privacy_route": "require_confirmation",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "What is the latest status of the task referenced by DEMO_016?",
+    "answer": "Latest status for the related subject is 'unclear'. Messages refer to the same subject but the final status remains uncertain.",
+    "supporting_message_ids": [
+      "MSG_0982",
+      "MSG_1002",
+      "DEMO_001",
+      "DEMO_016"
+    ],
+    "related_item_ids": [
+      "TASK_006",
+      "TASK_205",
+      "TASK_207"
+    ],
+    "group_id": "GROUP_011",
+    "retrieved_scores": [
+      {
+        "doc_id": "MSG_0136",
+        "score": 0.2177
+      },
+      {
+        "doc_id": "MSG_0561",
+        "score": 0.2177
+      },
+      {
+        "doc_id": "DEMO_016:TASK_006",
+        "score": 0.217
+      },
+      {
+        "doc_id": "GROUP_011",
+        "score": 0.2138
+      },
+      {
+        "doc_id": "MSG_0066:EVENT_015",
+        "score": 0.213
+      },
+      {
+        "doc_id": "MSG_0258:EVENT_051",
+        "score": 0.213
+      }
+    ],
+    "reason": "Answer derived from the related-message group containing the referenced ID.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": false
+  },
+  {
+    "query": "Was the compliance form approved by the finance director?",
+    "answer": "Insufficient evidence: no message confirms approval by the finance director.",
+    "supporting_message_ids": [
+      "DEMO_022",
+      "MSG_0546",
+      "MSG_0585"
+    ],
+    "related_item_ids": [],
+    "group_id": null,
+    "retrieved_scores": [
+      {
+        "doc_id": "DEMO_022",
+        "score": 1.0
+      },
+      {
+        "doc_id": "MSG_0546",
+        "score": 0.1816
+      },
+      {
+        "doc_id": "MSG_0585",
+        "score": 0.1816
+      },
+      {
+        "doc_id": "MSG_0045",
+        "score": 0.1683
+      },
+      {
+        "doc_id": "MSG_0398",
+        "score": 0.1683
+      },
+      {
+        "doc_id": "MSG_0624",
+        "score": 0.1633
+      }
+    ],
+    "reason": "Retrieved messages do not contain explicit approval evidence.",
+    "privacy_route": "process_locally",
+    "insufficient_evidence": true
+  }
+]

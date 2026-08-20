@@ -5398,5 +5398,1229 @@
     "category": "meeting_or_event",
     "confidence": 0.73,
     "reason": "Message proposes a meeting slot with date, time, and location."
+  },
+  {
+    "message_id": "MSG_0901",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0902",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0903",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0904",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0905",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0906",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0907",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0908",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0909",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0910",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0911",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0912",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0913",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0914",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0915",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0916",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0917",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0918",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0919",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0920",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0921",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0922",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0923",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0924",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0925",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0926",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0927",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0928",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0929",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0930",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_0931",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0932",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0933",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0934",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0935",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0936",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0937",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0938",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0939",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0940",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0941",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0942",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0943",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0944",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0945",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0946",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0947",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0948",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0949",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0950",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0951",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0952",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0953",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0954",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0955",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0956",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0957",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0958",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0959",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0960",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0961",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0962",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0963",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0964",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0965",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0966",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0967",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0968",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0969",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0970",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0971",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0972",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0973",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0974",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0975",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0976",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0977",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0978",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0979",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0980",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0981",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0982",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0983",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0984",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0985",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0986",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0987",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0988",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0989",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0990",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "MSG_0991",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0992",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0993",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0994",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0995",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0996",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0997",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0998",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_0999",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1000",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1001",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1002",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1003",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1004",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1005",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1006",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1007",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1008",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1009",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1010",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1011",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1012",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1013",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1014",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1015",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1016",
+    "category": "meeting_or_event",
+    "confidence": 0.73,
+    "reason": "Message schedules a meeting or event with date/time details."
+  },
+  {
+    "message_id": "MSG_1017",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1018",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1019",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1020",
+    "category": "meeting_or_event",
+    "confidence": 0.73,
+    "reason": "Message schedules a meeting or event with date/time details."
+  },
+  {
+    "message_id": "MSG_1021",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1022",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1023",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1024",
+    "category": "meeting_or_event",
+    "confidence": 0.73,
+    "reason": "Message schedules a meeting or event with date/time details."
+  },
+  {
+    "message_id": "MSG_1025",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1026",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1027",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1028",
+    "category": "meeting_or_event",
+    "confidence": 0.73,
+    "reason": "Message schedules a meeting or event with date/time details."
+  },
+  {
+    "message_id": "MSG_1029",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1030",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1031",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1032",
+    "category": "meeting_or_event",
+    "confidence": 0.73,
+    "reason": "Message schedules a meeting or event with date/time details."
+  },
+  {
+    "message_id": "MSG_1033",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1034",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1035",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "MSG_1036",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains credentials or authentication codes."
+  },
+  {
+    "message_id": "MSG_1037",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message includes access tokens or recovery secrets."
+  },
+  {
+    "message_id": "MSG_1038",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message exposes payment or financial identifiers."
+  },
+  {
+    "message_id": "MSG_1039",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1040",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1041",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1042",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains credentials or authentication codes."
+  },
+  {
+    "message_id": "MSG_1043",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1044",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message exposes payment or financial identifiers."
+  },
+  {
+    "message_id": "MSG_1045",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message includes access tokens or recovery secrets."
+  },
+  {
+    "message_id": "MSG_1046",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains credentials or authentication codes."
+  },
+  {
+    "message_id": "MSG_1047",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message includes access tokens or recovery secrets."
+  },
+  {
+    "message_id": "MSG_1048",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message exposes payment or financial identifiers."
+  },
+  {
+    "message_id": "MSG_1049",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1050",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1051",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1052",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains credentials or authentication codes."
+  },
+  {
+    "message_id": "MSG_1053",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "MSG_1054",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message exposes payment or financial identifiers."
+  },
+  {
+    "message_id": "MSG_1055",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message includes access tokens or recovery secrets."
+  },
+  {
+    "message_id": "MSG_1056",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1057",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1058",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1059",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1060",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1061",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1062",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1063",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1064",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1065",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1066",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1067",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1068",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1069",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1070",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1071",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1072",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1073",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1074",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1075",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1076",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1077",
+    "category": "general_information",
+    "confidence": 0.86,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1078",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1079",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "MSG_1080",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_001",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_002",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_003",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_004",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_005",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_006",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Sender requests an action with an explicit or implied deadline."
+  },
+  {
+    "message_id": "DEMO_007",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_008",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_009",
+    "category": "general_information",
+    "confidence": 0.66,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_010",
+    "category": "action_required",
+    "confidence": 0.72,
+    "reason": "Message contains an actionable request."
+  },
+  {
+    "message_id": "DEMO_011",
+    "category": "meeting_or_event",
+    "confidence": 0.73,
+    "reason": "Message schedules a meeting or event with date/time details."
+  },
+  {
+    "message_id": "DEMO_012",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains credentials or authentication codes."
+  },
+  {
+    "message_id": "DEMO_013",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains credentials or authentication codes."
+  },
+  {
+    "message_id": "DEMO_014",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "DEMO_015",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message contains data that should be treated as sensitive."
+  },
+  {
+    "message_id": "DEMO_016",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_017",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_018",
+    "category": "general_information",
+    "confidence": 0.76,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_019",
+    "category": "promotional",
+    "confidence": 0.88,
+    "reason": "Sender 'Promotions' is a promotional source with marketing content."
+  },
+  {
+    "message_id": "DEMO_020",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_021",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_022",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_023",
+    "category": "general_information",
+    "confidence": 0.62,
+    "reason": "Message conveys general status or informational content."
+  },
+  {
+    "message_id": "DEMO_024",
+    "category": "sensitive_information",
+    "confidence": 0.92,
+    "reason": "Message includes access tokens or recovery secrets."
   }
 ]
