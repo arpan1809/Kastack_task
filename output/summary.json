@@ -7,5 +7,13 @@
   "events_extracted": 171,
   "priorities_computed": 749,
   "groups_formed": 67,
-  "sensitive_detected": 103
+  "sensitive_detected": 103,
+  "classification_counts": {
+    "meeting_or_event": 177,
+    "action_required": 231,
+    "general_information": 365,
+    "sensitive_information": 115,
+    "personal_information": 115,
+    "promotional": 101
+  }
 }

@@ -3,20 +3,20 @@
   "queries_tested": 8,
   "baseline": {
     "implementation": "baseline_keyword_scan",
-    "avg_query_ms": 41.92,
+    "avg_query_ms": 9.78,
     "index_size_bytes": 321883,
     "quality_score": 1.0,
     "notes": "Linear keyword scan over all documents per query."
   },
   "optimized": {
     "implementation": "optimized_tfidf_index",
-    "avg_query_ms": 35.76,
+    "avg_query_ms": 9.52,
     "index_size_bytes": 1112328,
     "quality_score": 0.875,
-    "notes": "TF-IDF matrix built in 83.41 ms and reused across queries."
+    "notes": "TF-IDF matrix built in 19.69 ms and reused across queries."
   },
   "comparison": {
-    "response_time_speedup_x": 1.17,
+    "response_time_speedup_x": 1.03,
     "index_size_change_bytes": 790445,
     "quality_change": -0.125
   },

@@ -86,7 +86,16 @@ def index():
 @app.route("/api/summary")
 def api_summary():
     _ensure_outputs()
-    return jsonify(_load_json("summary.json"))
+    summary = _load_json("summary.json")
+    if not summary.get("classification_counts"):
+        data = _load_json("classifications.json")
+        if isinstance(data, list):
+            counts: dict[str, int] = {}
+            for row in data:
+                cat = row.get("category", "")
+                counts[cat] = counts.get(cat, 0) + 1
+            summary["classification_counts"] = counts
+    return jsonify(summary)
 
 
 @app.route("/api/classifications")

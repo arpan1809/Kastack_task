@@ -159,6 +159,11 @@ def run_l2_pipeline(
         except (IndexError, ValueError):
             return None
 
+    classification_counts: dict[str, int] = {}
+    for entry in classifications:
+        cat = entry["category"]
+        classification_counts[cat] = classification_counts.get(cat, 0) + 1
+
     summary = {
         "total_messages": len(messages),
         "l1_messages": sum(1 for m in messages if (n := _msg_num(m["message_id"])) is not None and n <= 900),
@@ -169,6 +174,7 @@ def run_l2_pipeline(
         "priorities_computed": len(priorities),
         "groups_formed": len(groups),
         "sensitive_detected": len(sensitive_findings),
+        "classification_counts": classification_counts,
     }
 
     paths = {
