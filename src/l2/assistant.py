@@ -115,15 +115,13 @@ def answer_query(
 
     scores = [{"doc_id": h.doc_id, "score": h.score} for h in hits[:6]]
 
-    if "critical" in lowered and ("demo" in lowered or "became" in lowered):
-        demo_hits = [h for h in hits if h.doc_id.startswith("DEMO_") or h.doc_id.startswith("MSG_")]
-        critical_msgs = [
-            d.message_id
-            for d in priorities
-            if d.priority == "critical" and (d.message_id.startswith("DEMO_") or d.message_id.startswith("MSG_10"))
+    if "critical" in lowered and "demo" in lowered:
+        demo_critical = [
+            d for d in priorities
+            if d.priority == "critical" and d.message_id.startswith("DEMO_")
         ]
-        if critical_msgs:
-            decision = next(d for d in reversed(priorities) if d.message_id in critical_msgs and d.priority == "critical")
+        if demo_critical:
+            decision = demo_critical[-1]
             item = items.get(decision.item_id)
             return AssistantAnswer(
                 query=query,

@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import math
+import re
+from collections import Counter
 from dataclasses import dataclass
 
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
-
 from src.sensitive import mask_message
+
+TOKEN_RE = re.compile(r"[a-z0-9]{3,}")
 
 
 @dataclass
@@ -18,32 +20,68 @@ class RetrievalHit:
     score: float
 
 
+def _tokenize(text: str) -> list[str]:
+    return TOKEN_RE.findall(text.lower())
+
+
 class SemanticIndex:
     def __init__(self) -> None:
-        self._vectorizer = TfidfVectorizer(stop_words="english", ngram_range=(1, 2), min_df=1)
-        self._matrix = None
         self._docs: list[dict] = []
+        self._doc_tokens: list[list[str]] = []
+        self._idf: dict[str, float] = {}
+        self._vectors: list[dict[str, float]] = []
 
     @property
     def size_bytes(self) -> int:
-        if self._matrix is None:
-            return 0
-        return int(self._matrix.data.nbytes + self._matrix.indices.nbytes + self._matrix.indptr.nbytes)
+        return sum(len(t) * 8 for vec in self._vectors for t in vec)
+
+    def _build_idf(self, doc_tokens: list[list[str]]) -> dict[str, float]:
+        df: Counter[str] = Counter()
+        for tokens in doc_tokens:
+            for term in set(tokens):
+                df[term] += 1
+        n = len(doc_tokens)
+        return {term: math.log((1 + n) / (1 + count)) + 1 for term, count in df.items()}
+
+    def _vectorize(self, tokens: list[str]) -> dict[str, float]:
+        counts = Counter(tokens)
+        total = len(tokens) or 1
+        vec: dict[str, float] = {}
+        for term, count in counts.items():
+            tf = count / total
+            vec[term] = tf * self._idf.get(term, 1.0)
+        return vec
+
+    @staticmethod
+    def _cosine(a: dict[str, float], b: dict[str, float]) -> float:
+        if not a or not b:
+            return 0.0
+        common = set(a) & set(b)
+        dot = sum(a[t] * b[t] for t in common)
+        na = math.sqrt(sum(v * v for v in a.values()))
+        nb = math.sqrt(sum(v * v for v in b.values()))
+        if na == 0 or nb == 0:
+            return 0.0
+        return dot / (na * nb)
 
     def build(self, documents: list[dict]) -> None:
         self._docs = documents
-        corpus = [doc["text"] for doc in documents]
-        self._matrix = self._vectorizer.fit_transform(corpus)
+        self._doc_tokens = [_tokenize(doc["text"]) for doc in documents]
+        self._idf = self._build_idf(self._doc_tokens)
+        self._vectors = [self._vectorize(tokens) for tokens in self._doc_tokens]
 
     def search(self, query: str, top_k: int = 8) -> list[RetrievalHit]:
-        if self._matrix is None or not self._docs:
+        if not self._docs:
             return []
-        query_vec = self._vectorizer.transform([query])
-        scores = cosine_similarity(query_vec, self._matrix).flatten()
-        ranked = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)
+        query_vec = self._vectorize(_tokenize(query))
+        scored = [
+            (idx, self._cosine(query_vec, vec))
+            for idx, vec in enumerate(self._vectors)
+        ]
+        scored.sort(key=lambda pair: pair[1], reverse=True)
         hits: list[RetrievalHit] = []
-        for idx in ranked[:top_k]:
-            if scores[idx] <= 0.05:
+        for idx, score in scored[:top_k]:
+            if score <= 0.03:
                 continue
             doc = self._docs[idx]
             hits.append(
@@ -51,7 +89,7 @@ class SemanticIndex:
                     doc_id=doc["id"],
                     doc_type=doc["type"],
                     text=doc["text"],
-                    score=round(float(scores[idx]), 4),
+                    score=round(float(score), 4),
                 )
             )
         return hits
@@ -103,11 +141,11 @@ def build_documents(
 
 
 def keyword_search(documents: list[dict], query: str, top_k: int = 8) -> list[RetrievalHit]:
-    terms = [t.lower() for t in query.split() if len(t) > 2]
+    terms = _tokenize(query)
     hits: list[RetrievalHit] = []
     for doc in documents:
-        text = doc["text"].lower()
-        score = sum(1 for term in terms if term in text) / max(len(terms), 1)
+        text_terms = set(_tokenize(doc["text"]))
+        score = sum(1 for term in terms if term in text_terms) / max(len(terms), 1)
         if score > 0:
             hits.append(
                 RetrievalHit(

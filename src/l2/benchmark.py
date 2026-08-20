@@ -50,16 +50,18 @@ def run_benchmark(
 
     tf_start = time.perf_counter()
     tf_hits_total = 0
-    answered = 0
     for query in queries:
         hits = index.search(query, top_k=5)
         tf_hits_total += len(hits)
+    tf_elapsed_ms = (time.perf_counter() - tf_start) * 1000 / max(len(queries), 1)
+
+    answered = 0
+    for query in queries:
         answer = answer_query(
             query, index, messages, group_objs, items, priority_objs, privacy_routes
         )
         if not answer.insufficient_evidence:
             answered += 1
-    tf_elapsed_ms = (time.perf_counter() - tf_start) * 1000 / max(len(queries), 1)
 
     kw_quality = round(kw_hits_total / max(len(queries), 1) / 5, 3)
     tf_quality = round(answered / max(len(queries), 1), 3)

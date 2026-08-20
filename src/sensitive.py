@@ -7,6 +7,12 @@ from dataclasses import dataclass
 
 SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
     (
+        "authentication_token",
+        re.compile(r"(?i)(Integration token:\s+)([\w\-]+)"),
+        "high",
+        "do_not_send_to_external_service",
+    ),
+    (
         "password",
         re.compile(r"(?i)((?:temporary password is|Use temporary password|password\s+(?:is\s+)?))([^\s,.;]+)"),
         "high",
@@ -87,6 +93,7 @@ SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
 ]
 
 MASK_REPLACEMENTS: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"(?i)(Integration token:\s+)[\w\-]+"), r"\1******"),
     (re.compile(r"(?i)((?:temporary password is|Use temporary password|password\s+(?:is\s+)?))[^\s,.;]+"), r"\1******"),
     (re.compile(r"(?i)((?:Your(?: new)?|fictional )?OTP is\s+)[\d\-]+"), r"\1******"),
     (
