@@ -104,9 +104,9 @@
   </style>
 </head>
 <body>
-  <header>
-    <h1>Message Intelligence Pipeline</h1>
-    <p>Local rule-based classification, task/event extraction, and sensitive-data detection</p>
+    <header>
+    <h1>Message Intelligence Pipeline (L1 + L2)</h1>
+    <p>Local rule-based classification, L2 priority/grouping, semantic assistant, privacy routing</p>
   </header>
   <main>
     <div class="grid" id="stats"></div>
@@ -150,6 +150,34 @@
     <section>
       <h2>Sensitive Information Detections</h2>
       <div id="sensitiveTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>L2 — Priority Engine</h2>
+      <div id="l2Stats" class="grid"></div>
+      <div id="prioritiesTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>L2 — Related Message Groups</h2>
+      <div id="groupsTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>L2 — Privacy Routing</h2>
+      <div class="tabs">
+        <button class="tab active" data-route="">All</button>
+        <button class="tab" data-route="process_locally">Local</button>
+        <button class="tab" data-route="require_confirmation">Confirm</button>
+        <button class="tab" data-route="block_external">Blocked</button>
+      </div>
+      <div id="privacyTable" class="loading">Loading...</div>
+    </section>
+
+    <section>
+      <h2>L2 — Intelligent Assistant (Demo Queries)</h2>
+      <div id="assistantTable" class="loading">Loading...</div>
+      <pre id="benchmarkBox" class="loading" style="margin-top:1rem">Loading benchmark...</pre>
     </section>
   </main>
 
@@ -255,6 +283,73 @@
         </table>`;
     }
 
+    function renderL2Stats(summary) {
+      document.getElementById("l2Stats").innerHTML = `
+        <div class="card"><h3>L2 Messages</h3><div class="value">${summary.l2_messages || 0}</div></div>
+        <div class="card"><h3>Priorities</h3><div class="value">${summary.priorities_computed || 0}</div></div>
+        <div class="card"><h3>Groups</h3><div class="value">${summary.groups_formed || 0}</div></div>
+        <div class="card"><h3>Demo Msgs</h3><div class="value">${summary.demo_messages || 0}</div></div>`;
+    }
+
+    function renderPriorities(rows) {
+      document.getElementById("prioritiesTable").innerHTML = `
+        <table>
+          <thead><tr><th>Msg</th><th>Item</th><th>Priority</th><th>Confidence</th><th>Signals</th><th>Reason</th></tr></thead>
+          <tbody>${rows.slice(0,25).map(r => `
+            <tr><td>${r.message_id}</td><td>${r.item_id}</td><td>${r.priority}</td>
+            <td>${r.confidence}</td><td>${(r.signals||[]).join(", ")}</td><td>${r.reason}</td></tr>`).join("")}
+          </tbody></table>`;
+    }
+
+    function renderGroups(rows) {
+      document.getElementById("groupsTable").innerHTML = `
+        <table>
+          <thead><tr><th>Group</th><th>Title</th><th>Status</th><th>Deadline</th><th>Messages</th><th>Summary</th></tr></thead>
+          <tbody>${rows.slice(0,15).map(g => `
+            <tr><td>${g.group_id}</td><td>${g.title}</td><td>${g.status}</td><td>${g.latest_deadline||"—"}</td>
+            <td>${g.related_message_ids.slice(0,4).join(", ")}...</td><td>${g.summary}</td></tr>`).join("")}
+          </tbody></table>`;
+    }
+
+    function renderPrivacy(rows) {
+      document.getElementById("privacyTable").innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>Route</th><th>Risk</th><th>Masked</th><th>Reason</th></tr></thead>
+          <tbody>${rows.slice(0,20).map(r => `
+            <tr><td>${r.message_id}</td><td>${r.route}</td><td class="risk-${r.risk}">${r.risk}</td>
+            <td>${r.masked_text}</td><td>${r.reason}</td></tr>`).join("")}
+          </tbody></table>`;
+    }
+
+    function renderAssistant(rows) {
+      document.getElementById("assistantTable").innerHTML = `
+        <table>
+          <thead><tr><th>Query</th><th>Answer</th><th>Evidence IDs</th><th>Reason</th></tr></thead>
+          <tbody>${rows.map(r => `
+            <tr><td>${r.query}</td><td>${r.answer}</td><td>${(r.supporting_message_ids||[]).join(", ")}</td><td>${r.reason}</td></tr>`).join("")}
+          </tbody></table>`;
+    }
+
+    async function initL2() {
+      const l2 = await fetchJson("/api/l2/summary");
+      renderL2Stats(l2);
+      renderPriorities(await fetchJson("/api/l2/priorities?limit=50"));
+      renderGroups(await fetchJson("/api/l2/groups?limit=20"));
+      renderPrivacy(await fetchJson("/api/l2/privacy?limit=30"));
+      renderAssistant(await fetchJson("/api/l2/demo-answers"));
+      const bench = await fetchJson("/api/l2/benchmark");
+      document.getElementById("benchmarkBox").textContent = JSON.stringify(bench, null, 2);
+      document.querySelectorAll("[data-route]").forEach(btn => {
+        btn.onclick = async () => {
+          document.querySelectorAll("[data-route]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const route = btn.dataset.route;
+          const url = route ? `/api/l2/privacy?route=${route}&limit=30` : "/api/l2/privacy?limit=30";
+          renderPrivacy(await fetchJson(url));
+        };
+      });
+    }
+
     async function init() {
       const summary = await fetchJson("/api/summary");
       renderStats(summary);
@@ -294,6 +389,7 @@
       renderTasks(await fetchJson("/api/tasks-events"));
 
       renderSensitive(await fetchJson("/api/sensitive"));
+      await initL2();
     }
 
     document.getElementById("analyzeBtn").onclick = async () => {
