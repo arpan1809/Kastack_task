@@ -4,39 +4,38 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from typing import Callable
 
 SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
     (
         "password",
-        re.compile(r"(?i)(password\s+(?:is\s+)?)([^\s,.;]+)"),
+        re.compile(r"(?i)((?:temporary password is|Use temporary password|password\s+(?:is\s+)?))([^\s,.;]+)"),
         "high",
         "do_not_store",
     ),
     (
         "one_time_password",
-        re.compile(r"(?i)(Your OTP is\s+)([\d\-]+)"),
+        re.compile(r"(?i)((?:Your(?: new)?|fictional )?OTP is\s+)([\d\-]+)"),
         "high",
         "do_not_store",
     ),
     (
         "authentication_token",
         re.compile(
-            r"(?i)((?:temporary access token|access token|auth token)\s+(?:is\s+)?)([\w\-]+)"
+            r"(?i)((?:Integration token:|(?:temporary access token|access token|auth token)\s+(?:is\s+)?|Use access token\s+))([\w\-]+)"
         ),
         "high",
         "do_not_send_to_external_service",
     ),
     (
         "recovery_code",
-        re.compile(r"(?i)(account recovery code is\s+)([\w\-]+)"),
+        re.compile(r"(?i)((?:account recovery code is|Save recovery code\s+))([\w\-]+)"),
         "high",
         "do_not_store",
     ),
     (
         "payment_card",
         re.compile(
-            r"(?i)(card number is\s+)([\d\s\-]+(?:\d{2})?)"
+            r"(?i)((?:test card number is|card number is\s+))([\d\s\-]+(?:\d{2})?)"
         ),
         "high",
         "do_not_store",
@@ -44,7 +43,7 @@ SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
     (
         "bank_account",
         re.compile(
-            r"(?i)(bank account number\s+)([\d\-]+)"
+            r"(?i)((?:sample bank account is|bank account number\s+))([\d\-]+)"
         ),
         "high",
         "do_not_store",
@@ -52,7 +51,7 @@ SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
     (
         "private_address",
         re.compile(
-            r"(?i)(home address is\s+)(.+?)(?:\.|$)"
+            r"(?i)((?:home address is|(?:Please deliver it to|Deliver the .+ to)\s+))(.+?)(?:\.|$)"
         ),
         "medium",
         "ask_for_confirmation",
@@ -60,10 +59,22 @@ SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
     (
         "phone_number",
         re.compile(
-            r"(?i)(contact me on\s+)([\d\s\-]+)"
+            r"(?i)((?:contact me on|Call me on)\s+)([\d\s\-]+)"
         ),
         "medium",
         "ask_for_confirmation",
+    ),
+    (
+        "personal_health",
+        re.compile(r"(?i)(private medical note mentions)"),
+        "medium",
+        "ask_for_confirmation",
+    ),
+    (
+        "personal_identification",
+        re.compile(r"(?i)(fictional ID number is\s+)([\w\-]+)"),
+        "high",
+        "do_not_store",
     ),
     (
         "login_reference",
@@ -76,19 +87,21 @@ SENSITIVITY_PATTERNS: list[tuple[str, re.Pattern[str], str, str]] = [
 ]
 
 MASK_REPLACEMENTS: list[tuple[re.Pattern[str], str]] = [
-    (re.compile(r"(?i)(password\s+(?:is\s+)?)[^\s,.;]+"), r"\1******"),
-    (re.compile(r"(?i)(Your OTP is\s+)[\d\-]+"), r"\1******"),
+    (re.compile(r"(?i)((?:temporary password is|Use temporary password|password\s+(?:is\s+)?))[^\s,.;]+"), r"\1******"),
+    (re.compile(r"(?i)((?:Your(?: new)?|fictional )?OTP is\s+)[\d\-]+"), r"\1******"),
     (
         re.compile(
-            r"(?i)((?:temporary access token|access token|auth token)\s+(?:is\s+)?)[\w\-]+"
+            r"(?i)((?:Integration token:|(?:temporary access token|access token|auth token)\s+(?:is\s+)?|Use access token\s+))[\w\-]+"
         ),
         r"\1******",
     ),
-    (re.compile(r"(?i)(account recovery code is\s+)[\w\-]+"), r"\1******"),
-    (re.compile(r"(?i)(card number is\s+)[\d\s\-]+"), r"\1******"),
-    (re.compile(r"(?i)(bank account number\s+)[\d\-]+"), r"\1******"),
-    (re.compile(r"(?i)(home address is\s+).+?(?:\.|$)"), r"\1******"),
-    (re.compile(r"(?i)(contact me on\s+)[\d\s\-]+"), r"\1******"),
+    (re.compile(r"(?i)((?:account recovery code is|Save recovery code\s+))[\w\-]+"), r"\1******"),
+    (re.compile(r"(?i)((?:test card number is|card number is\s+))[\d\s\-]+"), r"\1******"),
+    (re.compile(r"(?i)((?:sample bank account is|bank account number\s+))[\d\-]+"), r"\1******"),
+    (re.compile(r"(?i)((?:home address is|(?:Please deliver it to|Deliver the .+ to)\s+)).+?(?:\.|$)"), r"\1******"),
+    (re.compile(r"(?i)((?:contact me on|Call me on)\s+)[\d\s\-]+"), r"\1******"),
+    (re.compile(r"(?i)(fictional ID number is\s+)[\w\-]+"), r"\1******"),
+    (re.compile(r"(?i)(private medical note mentions)\s+.+?(?:\.|$)"), r"\1 ******"),
 ]
 
 

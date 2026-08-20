@@ -1,5 +1,6 @@
-# Dataset — do not publish
+# Datasets — do not publish
 L1_Candidate_Dataset/
+L2_Candidate_Dataset/
 *.csv
 
 # Python
