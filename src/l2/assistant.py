@@ -116,12 +116,22 @@ def answer_query(
     scores = [{"doc_id": h.doc_id, "score": h.score} for h in hits[:6]]
 
     if "critical" in lowered and "demo" in lowered:
-        demo_critical = [
-            d for d in priorities
-            if d.priority == "critical" and d.message_id.startswith("DEMO_")
-        ]
-        if demo_critical:
-            decision = demo_critical[-1]
+        seen_items: set[str] = set()
+        demo_critical_existing: list = []
+        for decision in priorities:
+            if not decision.message_id.startswith("DEMO_") or decision.priority != "critical":
+                continue
+            item = items.get(decision.item_id)
+            if not item:
+                continue
+            has_prior_history = any(
+                not mid.startswith("DEMO_") for mid in item.related_message_ids
+            )
+            if has_prior_history and decision.item_id not in seen_items:
+                demo_critical_existing.append(decision)
+                seen_items.add(decision.item_id)
+        if demo_critical_existing:
+            decision = demo_critical_existing[0]
             item = items.get(decision.item_id)
             return AssistantAnswer(
                 query=query,
